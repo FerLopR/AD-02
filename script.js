@@ -8,7 +8,7 @@ primerH2.style.color = "orange";
 
 // Cambiar un encabezado clickeable que cambie su color a marrón
 const nuevoH2 = document.createElement("h2");
-nuevoH2.textContent = "Haz clic aquí para cambiarme a marrón";
+nuevoH2.textContent = "Clic aquí para cambiarme a marrón";
 nuevoH2.style.cursor = "pointer"; // para que parezca clickeable
 
 // Añadimos un evento para cambiar el color al hacer clic

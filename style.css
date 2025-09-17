@@ -9,6 +9,12 @@ h1 {
 #red {
     color: red;
 }
+img {
+  width: 300px;  /* ancho fijo */
+  height: auto;  /* mantiene proporción */
+  border-radius: 10px; /* opcional: esquinas redondeadas */
+}
+
 
 *{
     margin: 0;
