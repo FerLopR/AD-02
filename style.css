@@ -1,0 +1,50 @@
+h1 {
+    color: green;
+}
+
+
+.blue {
+    color: green;
+}
+#red {
+    color: red;
+}
+
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box; /*parte del modelo de caja*/
+}
+#card{
+    width: 300px; /*ancho de la tarjeta*/
+    padding: 20px; /* relleno interno */
+    margin: 50px auto; /* centramos tarjeta horizontalmente */
+    border: 2px solid #0077b6; /* borde visible */
+    border-radius:12px; /* esquinas redondeadas */
+    box-shadow: 0 4px 0px rgba(0,0,0,0.2); /* sombra para dar relieve */
+    background-color: rgb(184,220,239); /* color de fondo */
+}
+/* *Selector por clase: . para mandarlo llamar  */
+.nombre{
+    font-size: 24px;
+    color: #023e80; 
+    margin-bottom: 10px; /* Espacio inferior entre elementos */
+}
+.description{
+    font-size: 16px;
+    color: #555; 
+    margin-bottom: 15px;
+}
+/* *Selector por etiquetas: todos los enlaces (a) tendran el mismo 
+destino */
+a{
+    text-decoration: none; /* Quita el subrayado del enlace */
+}
+.link{
+    display: inline-block;
+    padding: 8px 12px;
+    background-color:#0077b6;
+    color: white;
+    border-radius: 6px;
+    transition: background-color 0.3s ease;
+}
